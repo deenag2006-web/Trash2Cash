@@ -1,0 +1,5 @@
+Streamlit
+ultralytics
+pandas
+opencv-python
+gtts
