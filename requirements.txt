@@ -1,5 +1,6 @@
 Streamlit
 ultralytics
 pandas
-opencv-python
+opencv-python-headless
 gtts
+pillow
