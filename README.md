@@ -9,7 +9,7 @@ Smart AI for Every Home and Every Hand
 
 ## 🔗 Live Prototype, Demo Video & Deliverables
 - **🌐 Live Web Application:** [https://streamlit.app](https://streamlit.app)
-- **🎥 Project Implementation Video:** [Watch Demo Video on Google Drive](https://google.com)
+- **🎥 Project Implementation Video:** [Watch Demo Video on Google Drive](https://drive.google.com/file/d/1yqTvtKLwbKQqaKtluweTDRX6jKkQAjPI/view?usp=drivesdk)
 - **💻 GitHub Repository:** [https://github.com](https://github.com)
 
 ## 📂 Repository Contents
